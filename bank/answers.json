@@ -1,0 +1,30 @@
+{
+  "_about": "Hand-solved answers keyed by Testpad question id. MCQ answers are 0-based option indexes. Stepwise answers are listed in the order of the answer boxes on the page. Coding solutions live in bank/coding/<question_id>.java|.cpp|.c (the code that goes in the editable part of the editor).",
+  "courses": {
+    "6a5e644f47f5ebe5bad23bb3": "24CSE0317 - Algorithm Design & Implementation (2024 CSE, 5th sem)"
+  },
+  "mcq": {
+    "5a487fdfb1afa55f38fed73c": {"title": "Binary Search - 1", "answer": [0]},
+    "5a488049b1afa55f38fed741": {"title": "Binary Search - 3", "answer": [1]},
+    "5a488065b1afa55f38fed742": {"title": "Binary Search - 4", "answer": [1]},
+    "5a7dc881d287a634f8535ffe": {"title": "Heap : 1", "answer": [1]},
+    "5a7dc8b8d287a634f8536005": {"title": "Heap : 2", "answer": [1], "note": "Platform's key is option 1 (A[Parent(i)] > A[i]); the textbook definition is option 0 (>=)."},
+    "5a7dcac7d287a634f8536016": {"title": "Heap : 3", "answer": [1]},
+    "5a7dcb4bd287a634f8536017": {"title": "Heap : 4", "answer": [1]},
+    "5a7dcb9dd287a634f8536018": {"title": "Heap : 5", "answer": [2]},
+    "5a7dcc73d287a634f8536020": {"title": "Heap : 7", "answer": [3]},
+    "5a70693989496f09677d7516": {"title": "Priority Queue : 1", "answer": [2]},
+    "5a70698e89496f09677d7522": {"title": "Priority Queue : 2", "answer": [3]},
+    "5c755f719d2de26a8b769243": {"title": "Graph - 1", "answer": [2]},
+    "5c7561679d2de26a8b769245": {"title": "Graph - 2", "answer": [1]},
+    "5c7565239d2de26a8b769266": {"title": "Graph - 3", "answer": [3]},
+    "5c7565989d2de26a8b769267": {"title": "Graph - 4", "answer": [0]},
+    "5c7566099d2de26a8b769268": {"title": "Graph - 5", "answer": [1]},
+    "5c75671b9d2de26a8b769269": {"title": "Graph - 6", "answer": [3]}
+  },
+  "stepwise": {
+    "5a48801bb1afa55f38fed73d": {"title": "Binary Search - 2", "answers": ["9", "29"]},
+    "5a7dcbd9d287a634f8536019": {"title": "Heap : 6", "answers": ["No", "Yes", "No", "Yes", "No"]},
+    "5a7dcd18d287a634f8536021": {"title": "Heap : 8", "answers": ["4 5 9 14 10 8 6 12 7", "14 10 9 8 5 12 7 6 4"]}
+  }
+}
