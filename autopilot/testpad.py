@@ -118,8 +118,16 @@ def find_courses(page: Page, cfg: Config) -> list[tuple[str, str]]:
     """Return [(course_id, title)] for dashboard modules matching any name in cfg.courses."""
     page.goto(f"{cfg.base_url}/user-dashboard", wait_until="domcontentloaded")
     page.wait_for_timeout(1500)
-    links = page.evaluate("""() => [...document.querySelectorAll('a')]
-        .map(a => [a.getAttribute('href') || '', (a.innerText || '').trim()])""")
+    # Completed courses render the title without an href, so name icon links from their own card's title.
+    links = page.evaluate("""() => [...document.querySelectorAll('a')].map(a => {
+        let text = (a.innerText || '').trim();
+        for (let p = a.parentElement; !text && p; p = p.parentElement) {
+            const titles = p.querySelectorAll('.course-title');
+            if (titles.length === 1) text = (titles[0].innerText || '').trim();
+            if (titles.length) break;
+        }
+        return [a.getAttribute('href') || '', text];
+    })""")
     found: dict[str, str] = {}
     for href, text in links:
         m = COURSE_LINK_RE.search(href)

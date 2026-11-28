@@ -40,7 +40,10 @@ python run.py              # do everything that isn't complete yet
 python run.py --dry-run    # show what it would do, submit nothing
 python run.py list         # sections + your progress + bank coverage
 python run.py verify       # compile the bank on your PC against the full test cases (needs JDK / g++), submits nothing
+python run.py --sections Assignment   # only the Assignments tab (Assignment 1–5, 162 coding problems)
 ```
+
+The Assignments tab is listed as sections 15–19, after Learning Content. 150 of its problems pass with Testpad's own reference code (submitted via page hints). The other 12 are in the bank, because their reference code is missing, doesn't compile or fails its tests. *Unique Path III*'s stored expected outputs contradict its problem statement, so a correct solution can't match every test.
 
 Useful options: `--sections 2,3` or `--sections Heap,Graphs`, `--limit 5`, `--headless`, `--course "Some other module"`, `--redo` (also redo items already marked complete).
 
